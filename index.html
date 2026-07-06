@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Returning to Invoice Scanner…</title>
+</head>
+<body>
+  <p style="font-family: sans-serif; text-align: center; margin-top: 40px;">
+    Returning to Invoice Scanner…
+  </p>
+  <script>
+    // Xero redirects here after login with ?code=...&state=... (or ?error=...) in the URL.
+    // This page's only job is to hand that straight to the Invoice Scanner app.
+    var params = window.location.search || "";
+    window.location.replace("com.jannie.invoicescanner://xero-callback" + params);
+  </script>
+</body>
+</html>
